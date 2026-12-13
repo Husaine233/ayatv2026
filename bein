@@ -1,171 +1,284 @@
-[
-  {
-    "id": 25435,
-    "name": "beIN MAX 1 4K",
-    "url": "https://live.aab1.top/odai/123321/9088.ts",
-    "logo": "https://up6.cc/2026/05/177929485997331.png",
-    "user_agent": "Mozilla/5.0 (Linux; Android 14; LLY-LX2 Build/HONORLLY-L32; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/149.0.7827.91 Mobile Safari/537.36",
-    "group_title": "beIN MAX",
-    "refrens": "...",
-    "cookie": "",
-    "origin": "..",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25439,
-    "name": "beIN MAX 2 4k",
-    "url": "http://195.182.16.45:8080/live/omar777/01103978590/460864.ts",
-    "logo": "https://up6.cc/2026/05/177929492239961.png",
-    "user_agent": "Mozilla/5.0 (Linux; Android 14; LLY-LX2 Build/HONORLLY-L32; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/149.0.7827.91 Mobile Safari/537.36",
-    "group_title": "beIN MAX",
-    "refrens": "",
-    "cookie": "",
-    "origin": "",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25791,
-    "name": "beIN MAX 3 4K",
-    "url": "http://195.182.16.45:8080/live/omar777/01103978590/460867.ts",
-    "logo": "https://up6.cc/2026/05/177929498885651.png",
-    "user_agent": "...",
-    "group_title": "beIN MAX",
-    "refrens": "...",
-    "cookie": "",
-    "origin": "...",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25803,
-    "name": "beIN MAX 1 HD",
-    "url": "http://195.182.16.45:8080/live/omar777/01103978590/460862.ts",
-    "logo": "https://up6.cc/2026/05/177929485997331.png",
-    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
-    "group_title": "beIN MAX",
-    "refrens": "",
-    "cookie": "",
-    "origin": "",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25804,
-    "name": "beIN MAX 2 HD",
-    "url": "http://195.182.16.45:8080/live/omar777/01103978590/460865.ts",
-    "logo": "https://up6.cc/2026/05/177929492239961.png",
-    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
-    "group_title": "beIN MAX",
-    "refrens": "",
-    "cookie": "",
-    "origin": "",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25805,
-    "name": "beIN MAX 3 HD",
-    "url": "http://195.182.16.45:8080/live/omar777/01103978590/460868.ts",
-    "logo": "https://up6.cc/2026/05/177929498885651.png",
-    "user_agent": "",
-    "group_title": "beIN MAX",
-    "refrens": "",
-    "cookie": "",
-    "origin": "",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25809,
-    "name": "beIN MAX 1 SD",
-    "url": "http://195.182.16.45:8080/live/omar777/01103978590/460863.ts",
-    "logo": "https://up6.cc/2026/05/177929485997331.png",
-    "user_agent": "",
-    "group_title": "beIN MAX",
-    "refrens": "",
-    "cookie": "",
-    "origin": "",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25810,
-    "name": "beIN MAX 2 SD",
-    "url": "https://stream.cdncloud.stream/stream/9598ba7d5e2f/playlist.m3u8",
-    "logo": "https://up6.cc/2026/05/177929492239961.png",
-    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
-    "group_title": "beIN MAX",
-    "refrens": "https://www.pscp.tv/",
-    "cookie": "",
-    "origin": "https://www.pscp.tv",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25811,
-    "name": "beIN MAX 3 SD",
-    "url": "http://195.182.16.45:8080/live/omar777/01103978590/460869.ts",
-    "logo": "https://up6.cc/2026/05/177929498885651.png",
-    "user_agent": "",
-    "group_title": "beIN MAX",
-    "refrens": "",
-    "cookie": "",
-    "origin": "",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25838,
-    "name": "beIN MAX 4 4K",
-    "url": "http://195.182.16.45:8080/live/omar777/01103978590/460870.ts",
-    "logo": "https://r2.thesportsdb.com/images/media/channel/logo/BeIn_Sports_Max_4.png",
-    "user_agent": "",
-    "group_title": "beIN MAX",
-    "refrens": "",
-    "cookie": "",
-    "origin": "",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25844,
-    "name": "beIN MAX 4 HD",
-    "url": "https://stream.cdncloud.stream/stream/f8f4fe4cec5c/playlist.m3u8",
-    "logo": "https://r2.thesportsdb.com/images/media/channel/logo/BeIn_Sports_Max_4.png",
-    "user_agent": "",
-    "group_title": "beIN MAX",
-    "refrens": "",
-    "cookie": "",
-    "origin": "",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25850,
-    "name": "beIN MAX 4 SD",
-    "url": "http://195.182.16.45:8080/live/omar777/01103978590/460872.ts",
-    "logo": "https://r2.thesportsdb.com/images/media/channel/logo/BeIn_Sports_Max_4.png",
-    "user_agent": "",
-    "group_title": "beIN MAX",
-    "refrens": "",
-    "cookie": "",
-    "origin": "",
-    "om": "",
-    "scheme": ""
-  },
-  {
-    "id": 25884,
-    "name": "TOD",
-    "url": "https://player.xyzstreams.st/embed/bein-xyz-waUvqaAAC.m3u8",
-    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4zIAkKcViHVTMUwwrkRFH5H15adzqoPQCrzMJQi5d-Ec7sPPKpFiV3_s&s=10",
-    "user_agent": "Mozilla/5.0 (Linux; Android 14; LLY-LX2 Build/HONORLLY-L32; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/149.0.7827.91 Mobile Safari/537.36",
-    "group_title": "beIN MAX",
-    "refrens": "https://xyzstreams.st/",
-    "cookie": "",
-    "origin": "https://xyzstreams.st",
-    "om": "",
-    "scheme": ""
-  }
-]
+#EXTM3U
+- Tele : @V2R_3 
+- CH  :  @Xx_MO_ON_xX .
+# ===== DARIA PLUS =====
+
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 1 - 4K
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=23&si=2
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 1 - HD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=23&si=1
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 1 - SD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=23&si=0
+
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 2 - 4K
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=0&si=2
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 2 - HD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=0&si=1
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 2 - SD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=0&si=0
+
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 3 - 4K
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=1&si=2
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 3 - HD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=1&si=1
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 3 - SD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=1&si=0
+
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 4 - 4K
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=2&si=1
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 4 - HD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=2&si=0
+
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 5 - 4K
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=3&si=1
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 5 - HD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=3&si=0
+
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 6 - 4K
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=4&si=1
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 6 - HD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=4&si=0
+
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 7 - HD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=5&si=0
+
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 8 - HD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=6&si=0
+
+#EXTINF:-1 group-title="داريا بلص",داريا بلص 9 - HD
+https://arena-score.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=0
+
+
+# ===== DARIA PLUS - WEAK INTERNET =====
+
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 1 - 1080P
+https://iraqmaxpro1.cc.cd/iraq/bein1/1080.m3u8
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 1 - 480P
+https://iraqmaxpro1.cc.cd/iraq/bein1/480.m3u8
+
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 2 - 1080P
+https://iraqmaxpro1.cc.cd/iraq/bein2/1080.m3u8
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 2 - 480P
+https://iraqmaxpro1.cc.cd/iraq/bein2/480.m3u8
+
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 3 - 1080P
+https://iraqmaxpro1.cc.cd/iraq/bein3/1080.m3u8
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 3 - 480P
+https://iraqmaxpro1.cc.cd/iraq/bein3/480.m3u8
+
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 4 - 1080P
+https://iraqmaxpro1.cc.cd/iraq/bein4/1080.m3u8
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 4 - 480P
+https://iraqmaxpro1.cc.cd/iraq/bein4/480.m3u8
+
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 5 - 1080P
+https://iraqmaxpro1.cc.cd/iraq/bein5/1080.m3u8
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 5 - 480P
+https://iraqmaxpro1.cc.cd/iraq/bein5/480.m3u8
+
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 6 - 1080P
+https://iraqmaxpro1.cc.cd/iraq/bein6/1080.m3u8
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 6 - 480P
+https://iraqmaxpro1.cc.cd/iraq/bein6/480.m3u8
+
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 7 - 1080P
+https://iraqmaxpro1.cc.cd/iraq/bein7/1080.m3u8
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 7 - 480P
+https://iraqmaxpro1.cc.cd/iraq/bein7/480.m3u8
+
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 8 - 1080P
+https://iraqmaxpro1.cc.cd/iraq/bein8/1080.m3u8
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 8 - 480P
+https://iraqmaxpro1.cc.cd/iraq/bein8/480.m3u8
+
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 9 - 1080P
+https://iraqmaxpro1.cc.cd/iraq/bein9/1080.m3u8
+#EXTINF:-1 group-title="داريا بلص للنت الضعيف",داريا بلص 9 - 480P
+https://iraqmaxpro1.cc.cd/iraq/bein9/480.m3u8
+
+
+
+سيرفرات و قنوات تطبيق داريا لسه المطور منزلو طازه 😂 
+- Tele : @V2R_3 
+- CH  :  @Xx_MO_ON_xX .
+
+
+
+{
+  "version": 1,
+  "auto_update": true,
+  "lists": [
+    {
+      "id": 1,
+      "name": "داريا 1",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://foxbleu.org:8789/get.php?username=ludovic&password=8333&type=m3u_plus"
+    },
+    {
+      "id": 2,
+      "name": "داريا 2",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://a.norzro.cfd:80/get.php?username=8667593288&password=2505245402&type=m3u_plus"
+    },
+    {
+      "id": 3,
+      "name": "داريا 3",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://pyyxhon.xyz:80/get.php?username=Hajhaj2024&password=jcq30mm4&type=m3u_plus"
+    },
+    {
+      "id": 4,
+      "name": "داريا 4",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://kingtv.net:80/get.php?username=Abdell@h123&password=9cf4z6ZRmTxtlV7&type=m3u_plus"
+    },
+    {
+      "id": 5,
+      "name": "داريا 5",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://km-in.org/get.php?username=2668540210&password=6162688614&type=m3u_plus&output=ts"
+    },
+    {
+      "id": 6,
+      "name": "داريا 6",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://falcon-sa.xyz:80/get.php?username=2232112327&password=997B99D9&type=m3u_plus"
+    },
+    {
+      "id": 7,
+      "name": "داريا 7",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://electro-nat.com:80/get.php?username=7d376c6768f2&password=3919a0ad12&type=m3u"
+    },
+    {
+      "id": 8,
+      "name": "داريا 8",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://mhav1.com:2095/get.php?username=m0106716m&password=AH2024sh&type=m3u_plus"
+    },
+    {
+      "id": 9,
+      "name": "داريا 9",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://s.showplustv.pro:80/get.php?username=Hazembadran6&password=1582356&type=m3u_plus"
+    },
+    {
+      "id": 10,
+      "name": "داريا 10",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://sa.xurvani.cfd:80/get.php?username=40737595&password=65790382&type=m3u_plus"
+    },
+    {
+      "id": 11,
+      "name": "داريا 11",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://jokerip.com:80/get.php?username=f0:70:4f:2f:49:04&password=VnBMVYSTQH&type=m3u"
+    },
+    {
+      "id": 12,
+      "name": "داريا 12",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://magicott4u.space:2052/get.php?username=e3mBWjY2&password=t7haQQ9&type=m3u_plus"
+    },
+    {
+      "id": 13,
+      "name": "داريا 13",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://oscartvland.tv:80/get.php?username=eslam01000041422&password=01000041422eslam&type=m3u_plus"
+    },
+    {
+      "id": 14,
+      "name": "داريا 14",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://8k.lol:80/get.php?username=21063429456524&password=28501790747750&type=m3u_plus"
+    },
+    {
+      "id": 15,
+      "name": "داريا 15",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://abc123.ovh:7355/get.php?username=PR4009852784551&password=9495509345414&type=m3u_plus"
+    },
+    {
+      "id": 16,
+      "name": "داريا 16",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://activefrance.net:80/get.php?username=178967716501549&password=CUL55YR1FL69&type=m3u"
+    },
+    {
+      "id": 17,
+      "name": "داريا 17",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://81309-facial.tx-4kott.com:80/get.php?username=ru5jci2x2k&password=7wayz6w53q&type=m3u"
+    },
+    {
+      "id": 18,
+      "name": "داريا 18",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://sansatplus.net:88/get.php?username=02020567602649&password=02020567602649&type=m3u"
+    },
+    {
+      "id": 19,
+      "name": "داريا 19",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://amigo8k.org:80/get.php?username=55fca8be2&password=826b01ab8&type=m3u"
+    },
+    {
+      "id": 20,
+      "name": "داريا 20",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://redfoxx.me:80/get.php?username=d0:d0:03:4e:d0:6f&password=07gf15a5d&type=m3u_plus"
+    },
+    {
+      "id": 21,
+      "name": "داريا 21",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://yesuhj.mvten.net:80/get.php?username=0923222517&password=457312556&type=m3u_plus"
+    },
+    {
+      "id": 22,
+      "name": "داريا 22",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://cross01.tvct.net:80/get.php?username=f0:70:4f:cb:bf:17&password=SVMJN2UCOB&type=m3u"
+    },
+    {
+      "id": 23,
+      "name": "داريا 23",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://asmr4k.pro:8080/get.php?username=3146007635&password=5780662145&type=m3u"
+    },
+    {
+      "id": 24,
+      "name": "داريا 24",
+      "type": "m3u",
+      "enabled": true,
+      "url": "http://cf.cdn-88.me:80/get.php?username=202540337be&password=1f90243758&type=m3u"
+    }
+  ]
+}
+
+سيرفرات و قنوات تطبيق داريا لسه المطور منزلو طازه 😂 
+- Tele : @V2R_3 
+- CH  :  @Xx_MO_ON_xX .
